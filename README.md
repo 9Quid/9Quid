@@ -3,7 +3,7 @@
 
 **Junior SOC Analyst** · Detection & Response · Splunk · Microsoft Sentinel · EDR
 
-My path into cybersecurity started after I fell victim to a vishing scam. Since then I've been learning how attacks work and how to defend against them, mostly by building labs, breaking things and investigating what I find.
+My path into cybersecurity started after I fell victim to a phishing scam. Since then I've been learning how attacks work and how to defend against them, mostly by building labs, breaking things and investigating what I find.
 
 ## Featured projects
 - **[Home-SOC-Lab](https://github.com/9Quid/Home-SOC-Lab)**: a free, step-by-step guide to building a home SOC with Splunk, Sysmon, Squid, LimaCharlie EDR, Jira and Atomic Red Team. It covers blind investigations, case management, automated alert-to-case pipelines and detection engineering.
